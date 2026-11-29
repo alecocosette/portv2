@@ -8,6 +8,7 @@ import localFont from 'next/font/local'
 import resume from './resume.png';
 import linkedin from './linkedin.svg';
 import github from './github.png';
+import ProfileCoin from './components/ProfileCoin';
 
 export const anotherMarioFont = localFont({
   src:'./mario-party-hudson/dicecondesedlight.ttf',
@@ -101,14 +102,9 @@ const StarBackground = dynamic(() => import('./components/StarBackground'), {
 
       <main className="flex flex-col md:flex-row items-center justify-center space-x-0 md:space-x-[10rem] md:mt-8">
           <ProfileSection />
+          <ProfileCoin />
         
         
-        <div className="w-full md:w-1/3 flex justify-center md:justify-start mt-8 md:mt-0">
-         <div className="w-75 h-75 md:w-85 md:h-85 rounded-full shadow-lg border-0.01 overflow-hidden flex justify-center items-center float hover:scale-110">
-          <Image src="/check.png" alt="Profile Placeholder" width={400} height={400} priority
-          className="w-110 h-110 md:w-150 md:h-150 object-cover overflow-hidden hover:scale-100" />
-         </div>
-           </div>
 
       </main>
          <div className="flex space-x-10 md:space-x-15 mt-6 md:items-right justify-center">  
@@ -116,14 +112,13 @@ const StarBackground = dynamic(() => import('./components/StarBackground'), {
           className="md:opacity-75 hover:opacity-100 rounded-2xl hover:scale-105   transition flex items-center justify-center md:w-40 md:h-15 w-25 h-15 bg-black">
            <span className=" text-white md:text-3xl text-sm">GitHub</span> 
        </a>
-       {/*
-
+      
        
-            <a href="/resume.pdf" target="_blank" rel="noopener noreferrer" 
+        <a href="/resume.pdf" target="_blank" rel="noopener noreferrer" 
           className="md:opacity-75 hover:opacity-100 rounded-2xl hover:scale-105 transition flex items-center justify-center md:w-40 md:h-15 w-25 h-15 bg-gray-400">
            <span className=" text-white md:text-3xl text-sm ">Resume</span> 
        </a>
-     */}
+    
           <a href="https://www.linkedin.com/in/alejaimes/" target="_blank" rel="noopener noreferrer" 
           className="md:opacity-75 hover:opacity-100 rounded-2xl hover:scale-105 transition flex items-center justify-center md:w-40 md:h-15 w-25 h-15 bg-blue-500">
            <span className=" text-sky-100 md:text-3xl text-sm items-center  justify-center">LinkedIn</span>  

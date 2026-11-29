@@ -116,8 +116,45 @@ className="flex flex-col md:flex-row md:space-x-25 md:mt-3 items-center justify-
 
 
          <div className="flex flex-col space-y-20 mt-6 items-center justify-center">
-          <motion.a 
-            href="https://www.bny.com/corporate/global/en.html" target="_blank" rel="noopener noreferrer" 
+          <motion.a
+            href="https://sreal.ucf.edu/" target="_blank" rel="noopener noreferrer"
+            whileHover={{ scale: 1.02 }}
+            whileTap={{ scale: 0.95 }}
+            transition={{ type: "spring", stiffness: 400, damping: 10 }}
+            className="flex flex-col-reverse md:flex-row items-center md:items-start w-[95vw] md:w-full md:max-w-6xl h-auto md:h-80 md:opacity-75 hover:opacity-100 bg-gray-600 rounded-2xl p-4 md:px-4 md:py-6"
+        >
+
+
+
+
+  <div className="flex flex-col flex-1 mt-4 md:mt-0">
+    <span className="
+      text-white text-3xl md:text-7xl
+      leading-tight md:leading-none mb-2
+      [text-shadow:3px_3px_#000] md:[text-shadow:5px_5px_#000000,_-4px_-4px_#000000,_5px_-5px_#000000,_-5px_5px_#000000]
+    ">
+      Software Engineer Intern
+    </span>
+
+    <span className="text-white text-xl md:text-3xl mb-4 [text-shadow:2px_2px_#000] md:[text-shadow:2px_2px_#000000,_-2px_-2px_#000000,_3px_-3px_#000000,_-3px_3px_#000000]">
+      Institute for Simulation and Training (May 2026 - Present)
+    </span>
+
+    <div className="text-white text-sm md:text-lg space-y-2 leading-relaxed">
+      <p>I built and tested XR tools that let people using different headsets share the same virtual space.</p>
+      <p>I helped keep that space aligned as people moved around and made it easier to set up demos on multiple headsets.</p>
+      <p>I also prototyped a way to keep track of objects when they went out of view.</p>
+    </div>
+  </div>
+
+  <Image
+    src={srealLogo}
+    alt="SREAL Logo"
+    className="w-32 h-32 rounded-2xl md:w-70 md:h-70 bg-white self-center md:justify-right items-right"
+  />
+        </motion.a>
+          <motion.a
+            href="https://www.bny.com/corporate/global/en.html" target="_blank" rel="noopener noreferrer"
             whileHover={{ scale: 1.02 }}
             whileTap={{ scale: 0.95 }}
             transition={{ type: "spring", stiffness: 400, damping: 10 }}
@@ -137,14 +174,13 @@ className="flex flex-col md:flex-row md:space-x-25 md:mt-3 items-center justify-
     </span>
 
     <span className="text-white text-xl md:text-3xl mb-4 [text-shadow:2px_2px_#000] md:[text-shadow:2px_2px_#000000,_-2px_-2px_#000000,_3px_-3px_#000000,_-3px_3px_#000000]">
-      BNY (Aug 2026 - Present)
+      BNY (Aug 2026 - Nov 2026)
     </span>
 
     <div className="text-white text-sm md:text-lg space-y-2 leading-relaxed">
-      <p>Working on infrastructure and architecture</p>
-      <p></p>
-      <p></p>
-      <p></p>
+      <p>I helped deploy a banking platform on Azure and troubleshoot issues across its services.</p>
+      <p>I improved how the platform handled slow requests and tested how it responded to outages.</p>
+      <p>I used Terraform to bring services back after a cluster failure.</p>
     </div>
   </div>
 
@@ -155,46 +191,6 @@ className="flex flex-col md:flex-row md:space-x-25 md:mt-3 items-center justify-
       className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-40 h-40 md:w-100 md:h-100  rounded-2xl object-contain"
     />
   </div>
-        </motion.a>
-          <motion.a 
-            href="https://sreal.ucf.edu/" target="_blank" rel="noopener noreferrer" 
-            whileHover={{ scale: 1.02 }}
-            whileTap={{ scale: 0.95 }}
-            transition={{ type: "spring", stiffness: 400, damping: 10 }}
-            className="flex flex-col-reverse md:flex-row items-center md:items-start w-[95vw] md:w-full md:max-w-6xl h-auto md:h-80 md:opacity-75 hover:opacity-100 bg-gray-600 rounded-2xl p-4 md:px-4 md:py-6"
-        >
-           
-
-    
-    
-  <div className="flex flex-col flex-1 mt-4 md:mt-0">
-    <span className="
-      text-white text-3xl md:text-7xl 
-      leading-tight md:leading-none mb-2
-      [text-shadow:3px_3px_#000] md:[text-shadow:5px_5px_#000000,_-4px_-4px_#000000,_5px_-5px_#000000,_-5px_5px_#000000]
-    ">
-      Software Engineer Intern
-    </span>
-
-    <span className="text-white text-xl md:text-3xl mb-4 [text-shadow:2px_2px_#000] md:[text-shadow:2px_2px_#000000,_-2px_-2px_#000000,_3px_-3px_#000000,_-3px_3px_#000000]">
-      Institute for Simulation and Training (May 2026 - Present)
-    </span>
-
-    <div className="text-white text-sm md:text-lg space-y-2 leading-relaxed">
-      <p> Software Engineer Intern working on XR glasses development and testing used for various projects.</p>
-      <p>Worked with a team of developers to make an interactive and precise multiuser experience.</p>
-      <p>
-      Created a kiosk mode for the XR application to allow for a faster and more beginner friendly demo for participants.
-      </p>
-      <p></p>
-    </div>
-  </div>
-
-  <Image 
-    src={srealLogo} 
-    alt="SREAL Logo" 
-    className="w-32 h-32 rounded-2xl md:w-70 md:h-70 bg-white self-center md:justify-right items-right" 
-  /> 
         </motion.a>
 
 

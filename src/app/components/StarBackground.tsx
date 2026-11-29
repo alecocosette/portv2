@@ -75,6 +75,7 @@ export default function StarBackground() {
     gl.vertexAttribPointer(pos, 2, gl.FLOAT, false, 0, 0);
     const timeLoc = gl.getUniformLocation(program, "u_time");
     const resLoc = gl.getUniformLocation(program, "u_resolution");
+    const loopSeconds = 128 * Math.PI;
     let animationFrameId: number;
     const render = (time: number) => {
       if (canvas.width !== window.innerWidth || canvas.height !== window.innerHeight) {
@@ -82,7 +83,7 @@ export default function StarBackground() {
           canvas.height = window.innerHeight;
           gl.viewport(0, 0, canvas.width, canvas.height);
       }
-      gl.uniform1f(timeLoc, time * 0.001);
+      gl.uniform1f(timeLoc, (time * 0.001) % loopSeconds);
       gl.uniform2f(resLoc, canvas.width, canvas.height);
 
       gl.drawArrays(gl.TRIANGLES, 0, 6);
