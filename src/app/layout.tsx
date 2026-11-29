@@ -78,7 +78,7 @@ export const metadata: Metadata = {
         url: "https://alejaimes.dev",
         title: "Alejandro Jaimes",
         description:
-            "Software Engineer Intern at SREAL in the Institute for Simulation and Training, UCF Computer Science student with a Robotics minor, Best Overall winner at Knight Hacks IX, President of Graphics Programming Knights, former BNY Software Engineer Intern, and a Venezuelan in Tech",
+            "Software Engineer Intern at SREAL in the Institute for Simulation and Training, former BNY Software Engineer Intern, President of Graphics Programming Knights, UCF Computer Science student with a Robotics minor and a Venezuelan in Tech",
         siteName: "Alejandro Jaimes",
         images: [
              {url: "https://alejaimes.dev/thinkingale.jpg", width: 800, height: 600, alt: "Alejandro Jaimes" },
@@ -88,7 +88,7 @@ export const metadata: Metadata = {
     twitter: {
         card: "summary_large_image",
         title: "Alejandro Jaimes",
-        description: "Software Engineer Intern at SREAL in the Institute for Simulation and Training, UCF Computer Science student with a Robotics minor, Best Overall winner at Knight Hacks IX, President of Graphics Programming Knights, former BNY Software Engineer Intern, and a Venezuelan in Tech",
+        description: "            Software Engineer Intern at SREAL in the Institute for Simulation and Training, former BNY Software Engineer Intern, President of Graphics Programming Knights, UCF Computer Science student with a Robotics minor and a Venezuelan in Tech",
         images: ["https://alejaimes.dev/thinkingale.webp"],
     },
   
