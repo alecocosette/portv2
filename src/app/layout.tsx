@@ -16,7 +16,7 @@ const geistMono = Geist_Mono({
 export const metadata: Metadata = {
   title: "Alejandro Jaimes",
   
-  description: "Software Engineer Intern at BNY & SREAL in the Institute for Simulation and Training, President of Graphics Programming Knights, Outreach Member of Knight Hacks, UCF Student of Computer Science, and a Venezuelan in Tech",
+  description: "Software Engineer Intern at SREAL in the Institute for Simulation and Training, former BNY Software Engineer Intern, President of Graphics Programming Knights, UCF Computer Science student with a Robotics minor and a Venezuelan in Tech",
   keywords:[
     "Alejandro Jaimes",
     "Software Engineer",
@@ -36,8 +36,31 @@ export const metadata: Metadata = {
     "Outreach",
     "Unity",
     "BNY",
-
-
+    "Robotics",
+    "UCF Robotics",
+    "ROS2",
+    "SLAM",
+    "NVIDIA Jetson",
+    "Jetson Orin Nano",
+    "Embedded Systems",
+    "ESP32",
+    "Arduino",
+    "LiDAR",
+    "Spatial Computing",
+    "Extended Reality",
+    "Augmented Reality",
+    "Vision Language Models",
+    "CUDA",
+    "HIP",
+    "ROCm",
+    "PyTorch",
+    "OpenCV",
+    "OpenGL",
+    "Python",
+    "Azure",
+    "AWS",
+    "Terraform",
+    "Knight Hacks IX",
   ],
   authors:[{
     name: "Alejandro Jaimes"
@@ -55,7 +78,7 @@ export const metadata: Metadata = {
         url: "https://alejaimes.dev",
         title: "Alejandro Jaimes",
         description:
-            "Software Engineer Intern at BNY & SREAL in the Institute for Simulation and Training, President of Graphics Programming Knights, Outreach Member of Knight Hacks, UCF Student of Computer Science, and a Venezuelan in Tech",
+            "Software Engineer Intern at SREAL in the Institute for Simulation and Training, UCF Computer Science student with a Robotics minor, Best Overall winner at Knight Hacks IX, President of Graphics Programming Knights, former BNY Software Engineer Intern, and a Venezuelan in Tech",
         siteName: "Alejandro Jaimes",
         images: [
              {url: "https://alejaimes.dev/thinkingale.jpg", width: 800, height: 600, alt: "Alejandro Jaimes" },
@@ -65,7 +88,7 @@ export const metadata: Metadata = {
     twitter: {
         card: "summary_large_image",
         title: "Alejandro Jaimes",
-        description: "Software Engineer Intern at BNY & SREAL in the Institute for Simulation and Training, President of Graphics Programming Knights, Outreach Member of Knight Hacks, UCF Student of Computer Science, and a Venezuelan in Tech",
+        description: "Software Engineer Intern at SREAL in the Institute for Simulation and Training, UCF Computer Science student with a Robotics minor, Best Overall winner at Knight Hacks IX, President of Graphics Programming Knights, former BNY Software Engineer Intern, and a Venezuelan in Tech",
         images: ["https://alejaimes.dev/thinkingale.webp"],
     },
   
@@ -76,6 +99,29 @@ export const viewport = {
 
 };
 
+const base = "https://alejaimes.dev";
+const personImages = [
+  { file: "thinkingale.jpg", caption: "Alejandro Jaimes" },
+  { file: "headshot.jpg", caption: "Alejandro Jaimes headshot" },
+  { file: "alejaimes.jpg", caption: "Alejandro Jaimes" },
+  { file: "propcrop.jpg", caption: "Alejandro Jaimes, Software Engineer" },
+  { file: "alejandroJaimesTK.jpg", caption: "Alejandro Jaimes alongside TK at Knight Hacks" },
+  { file: "srealShow.webp", caption: "Alejandro Jaimes at SREAL, Institute for Simulation and Training" },
+  { file: "shellhacks1.webp", caption: "Alejandro Jaimes at Shell Hacks 2025" },
+  { file: "WINPROJL.jpg", caption: "Alejandro Jaimes winning 2nd place at Project Launch 2026" },
+  { file: "winBloomKnights.webp", caption: "Alejandro Jaimes winning 3rd place at Bloom Knights" },
+  { file: "bloomknightsale.webp", caption: "Alejandro Jaimes at Bloom Knights" },
+  { file: "workshopImage.jpg", caption: "Alejandro Jaimes presenting the GPK Math Workshop" },
+  { file: "thumbs.JPG", caption: "Alejandro Jaimes giving a thumbs up" },
+  { file: "mog.JPG", caption: "Alejandro Jaimes" },
+].map(({ file, caption }) => ({
+  "@type": "ImageObject",
+  "url": `${base}/${file}`,
+  "contentUrl": `${base}/${file}`,
+  "caption": caption,
+  "creator": { "@id": `${base}/#person` },
+}));
+
 const jsonLd = {
   "@context": "https://schema.org",
   "@graph": [
@@ -84,12 +130,19 @@ const jsonLd = {
       "@id": "https://alejaimes.dev/#person",
       "name": "Alejandro Jaimes",
       "url": "https://alejaimes.dev",
-      "image": "https://alejaimes.dev/thinkingale.jpg",
+      "image": personImages,
       "jobTitle": "Software Engineer Intern",
       "worksFor": {
         "@type": "Organization",
-        "name": "Bank of New York"
-        
+        "name": "Institute for Simulation and Training",
+        "department": {
+          "@type": "Organization",
+          "name": "SREAL"
+        },
+        "parentOrganization": {
+          "@type": "CollegeOrUniversity",
+          "name": "University of Central Florida"
+        }
       },
       "alumniOf": {
         "@type": "CollegeOrUniversity",
@@ -98,13 +151,46 @@ const jsonLd = {
       "nationality": "Venezuelan",
       "knowsAbout": [
         "Software Engineering",
-        "C++",
-        "Machine Learning",
+        "Robotics",
+        "ROS2",
+        "SLAM",
+        "Embedded Systems",
+        "NVIDIA Jetson",
+        "ESP32",
+        "Arduino",
+        "LiDAR",
         "Computer Vision",
+        "Vision Language Models",
+        "Machine Learning",
+        "PyTorch",
+        "OpenCV",
+        "MediaPipe",
+        "Spatial Computing",
+        "Extended Reality",
+        "Augmented Reality",
         "Computer Graphics",
         "GPU Programming",
+        "CUDA",
+        "HIP",
+        "ROCm",
+        "OpenGL",
         "Game Development",
-        "Unity"
+        "Unity",
+        "Unreal Engine",
+        "C",
+        "C++",
+        "Python",
+        "Java",
+        "C#",
+        "TypeScript",
+        "Assembly",
+        "Cloud Infrastructure",
+        "Azure",
+        "AWS",
+        "Terraform",
+        "Docker",
+        "Firebase",
+        "Linux"
       ],
       "sameAs": [
         "https://www.github.com/alecocosette",
