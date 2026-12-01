@@ -120,6 +120,10 @@ const personImages = [
   "contentUrl": `${base}/${file}`,
   "caption": caption,
   "creator": { "@id": `${base}/#person` },
+  "creditText": "Alejandro Jaimes",
+  "copyrightNotice": "© Alejandro Jaimes. All rights reserved.",
+  "license": `${base}/license`,
+  "acquireLicensePage": `${base}/license`,
 }));
 
 const jsonLd = {
